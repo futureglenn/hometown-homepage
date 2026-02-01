@@ -1,0 +1,111 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Gabarito", sans-serif;
+}
+
+#hero {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+        url("https://imgs.search.brave.com/1ACTya4V7Fb8ptSpErtdgmWScfmMi6328oI93zxF26k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aXRzYWxsYmVlLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/MC8wNy9TY2lvdG8t/TWlsZS1wYXJrLWNv/bHVtYnVzLXBsYWNl/cy10by12aXNpdDMt/MTQ0MHg4MTAuanBn");
+    background-size: cover;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 16px;
+    padding: 50px 0;
+    background-position: center;
+}
+
+#title {
+    color: white;
+    background-color: #457B9D;
+    padding: 8px 16px;
+    margin: 0px;
+    border-radius: 16px;
+}
+
+#subtitle {
+    color: white;
+    background-color: #1D3557;
+    padding: 8px 16px;
+    max-width: 400px;
+    margin: 0px;
+    border-radius: 16px;
+}
+
+.activity-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    filter: grayscale(100%);
+}
+
+.activity-image:hover {
+    filter: none;
+    }
+
+.activities-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #F1FAEE;
+    padding: 25px 0; 
+}
+
+.activities-grid {
+    display: flex;
+    margin: 0 auto;
+}
+
+.activity-card {
+    width: 250px;
+    padding: 10px;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card {
+    width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    text-align: center;
+    background: #A8DADC;
+    color: #1D3557;
+    border-bottom: 8px solid #1D3557;
+}
+
+.guide-text {
+    width: 300px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.guide-text h4,
+.guide-text h3 {
+    margin: 0;
+}
